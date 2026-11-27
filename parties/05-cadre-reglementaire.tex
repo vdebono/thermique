@@ -9,15 +9,22 @@ La France a adopté un objectif national de neutralité carbone en 2050, instaur
 Le secteur du bâtiment représente 45\% de la consommation énergétique nationale\footfullcite{ademe-batiments}et 19\,\% des émissions de gaz à effet de serre (associées à l'utilisation de l'énergie)\footfullcite{xpair-obec}.
 
 \section{RT 2012}
-A écrire
-\section{E+ C-}
-A écrire
+la RT 2012 fixe pour les bâtiments neufs un plafond de consommation d'énergie primaire ($C_{ep}$) d'environ 50 kWhep/m².an, modulé selon la zone climatique, l'altitude et la surface. Ce plafond porte sur cinq usages principaux : chauffage, refroidissement, eau chaude sanitaire, éclairage et consommation auxiliaire (pompes, ventilateurs, VMC et CTA). Elle impose un besoin bioclimatique maximal (Bbio), une température intérieure de confort d'été ($T_{ic}$), et un test d'étanchéité à l'air. la RT 2012 prenait en compte le confort d'été, mais la méthode de calcul et de considération a été complètement revue au moment de passer à la réglementation suivante, qui sera la RE 2020
+
+La RT2012 s’appliquait aux permis de construire déposés à partir d'octobre 2011 pour le tertiaire, puis à partir de janvier 2013 pour les logements et les autres usages. Elle ne concernait que le neuf. Actuellement, la RE2020 à progressivement remplacé la RT2012, qui n'est donc plus d'actualité. Néanmoins, la RT 2012 reste en vigueur pour quelques programmes résiduels commeles tribunaux et palais de justice.
+
+\section {RT existant}
+La RT existant est la réglementation actuellement en vigueur pour les projets de rénovation. Elle distingue deux approches. 
+L'approche \emph{élément par élément} qui est le cas général : tout élément remplacé ou installé doit atteindre une performance minimale, par exemple un $R$ minimal pour un isolant, ou un rendement minimal pour une chaudière.
+L'approche \emph{globale} qui concerne les rénovations lourdes de bâtiments de plus de 1\,000~m², construits après 1948. On y vérifie, comme dans la RT2012 des projets neuf, une consommation ($Cep$) et un confort d'été (Tic) par rapport à une référence. 
+
+Cette réglementation, est uniquement énergétique. Elle ne contient ni indicateur carbone ni degrés-heures d'inconfort, contrairement à la RE2020.
 
 \chapter{RE 2020}
 \label{chap:re2020}
 
 \section{Présentation}
-La France s'est dotée d'une nouvelle réglementation environnementale en 2022, qui prend progressivement la suite de la RT 2012, il s'agit de la RE 2020.
+La France s'est dotée d'une réglementation environnementale en 2022, qui prend progressivement la suite de la RT 2012, la RE 2020.
 Nous passons d'une Réglementation Thermique (RT) à une Réglementation Environnementale (RE).
 
 Elle poursuit des objectifs d'amélioration de la performance énergétique des bâtiments neufs, de réduction de leur impact sur le climat (prise en compte des émissions de gaz à effet de serre sur l'ensemble du cycle de vie des bâtiments) et de leur adaptation aux conditions climatiques futures (renforcement du confort d'été)\footfullcite{guide-re2020}
@@ -64,21 +71,22 @@ La RE 2020 est entrée en vigueur le 1\textsuperscript{er} janvier 2022 pour les
 L'\textbf{analyse du cycle de vie} (\textbf{ACV}) est une méthode d'évaluation permettant de réaliser un bilan environnemental \textbf{multicritère} d'un système (produit, service ou procédé) sur \textbf{l'ensemble de son cycle de vie} : extraction des matières premières, fabrication, transport, distribution, utilisation, fin de vie, valorisation.
 
 \subsection*{L'unité fonctionnelle}
-La norme ISO 14044 définit l'unité fonctionnelle comme la « performance quantifiée d'un système de produits, destinée à être utilisée comme unité de référence dans une ACV ».
+La norme ISO 14044 définit l'unité fonctionnelle comme la « \textit{performance quantifiée d'un système de produits, destinée à être utilisée comme unité de référence dans une ACV}».
 
 En ACV, on ne compare pas des objets : on compare la même fonction rendue par des objets ou systèmes différents. L'unité fonctionnelle est la traduction mesurable de cette fonction.
 
 \subsection*{FDES}
 Une Fiche de Déclaration Environnementale et Sanitaire (FDES) est une déclaration environnementale normée. Elle contient les résultats de l'analyse de cycle de vie d'un produit ainsi que des informations sanitaires.
-Les FDES sont accessibles sur la base INIES : \texttt{https://base-inies.fr/consultation/recherche}.
+Les FDES sont accessibles sur la base INIES : \\
+\texttt{https://base-inies.fr/consultation/recherche}
 
 \subsection*{$I_c$ construction}
-L'$I_c$ construction (kgeqCO$_2$/m$^2$) représente l'impact de la construction sur le changement climatique, il prend en compte matériaux les équipements ainsi que leur mise en œuvre sur le chantier : un bilan carbone sur les matériaux, équipements et le chantier est à effectuer en prenant en compte tout le cycle de vie du bâtiment (transports des matériaux lors de leur fabrication jusqu'à la démolition de l'ouvrage).
-Les seuils moyens sont évolutifs et donnés par le gouvernement par typologie de programme dans le tableau \ref{tab:ic-construction-seuils}
+L'$I_c$ construction (kg\,éq.\,CO$_2$/m$^2$) représente l'impact de la construction sur le changement climatique, il prend en compte les matériaux et les équipements ainsi que leur mise en œuvre sur le chantier : un bilan carbone sur les matériaux, équipements et le chantier est à effectuer en prenant en compte tout le cycle de vie du bâtiment (de la fabrication et du transport des matériaux jusqu'à la démolition de l'ouvrage).
+Les seuils moyens sont évolutifs et donnés par le gouvernement par typologie de programme dans le tableau \ref{tab:ic-construction-seuils}.
 
 \begin{table}[htbp]
 \centering
-\caption{Seuils $I_{c,\mathrm{construction},\mathrm{maxmoyen}}$ (kgCO$_2$e/m$^2$)}
+\caption{Seuils $I_{c,\textrm{construction},\mathrm{maxmoyen}}$ (kg\,éq.\,CO$_2$/m$^2$)}
 \label{tab:ic-construction-seuils}
 \begin{tabular}{l|c|c|c|c}
 
@@ -86,51 +94,61 @@ Les seuils moyens sont évolutifs et donnés par le gouvernement par typologie d
 \hline
 Logement collectif & 740 & 650 & 580 & 490 \\
 Bureau & 980 & 810 & 710 & 600 \\
-Enseignement & 900 & 770 & 680 & 590 \\
+Enseignement  & 900 & 770 & 680 & 590 \\
 
 \end{tabular}
+
+\smallskip
+{\footnotesize Pour les IGH (Immeubles de grande hauteur), le seuil en 2028 est 95\,\% du seuil 2025, seuil 2031 = 95\,\% du seuil 2028.}
 \end{table}
 
 \subsection*{$I_c$ énergie}
-L'$I_c$ énergie (kgeqCO$_2$/m$^2$) représente l'impact de l'énergie sur le changement climatique (il prend en compte la consommation d'énergie et d'eau). Un bilan carbone est à effectuer en prenant en compte l'impact carbone de la production d'énergie et d'eau utilisées dans le bâtiment durant toute sa durée de vie.
-Les seuils moyens sont évolutifs et donnés par le gouvernement par typologie de programme dans le tableau \ref{tab:ic-energie-seuils}
+L'$I_c$ énergie (kg\,éq.\,CO$_2$/m$^2$) représente l'impact de l'énergie sur le changement climatique (il prend en compte la consommation d'énergie et d'eau). Un bilan carbone est à effectuer en prenant en compte l'impact carbone de la production d'énergie et d'eau utilisées dans le bâtiment durant toute sa durée de vie.
+Les seuils moyens sont évolutifs et donnés par le gouvernement par typologie de programme dans le tableau \ref{tab:ic-energie-seuils}.
 
 \begin{table}[htbp]
 \centering
-\caption{Seuils $I_{c,\textrm{énergie},\mathrm{maxmoyen}}$ (kgCO$_2$e/m$^2$)}
+\caption{Seuils $I_{c,\textrm{énergie},\mathrm{maxmoyen}}$ (kg\,éq.\,CO$_2$/m$^2$)}
 \label{tab:ic-energie-seuils}
 \begin{tabular}{l|c|c|c}
 
 \textbf{Usage} & \textbf{2022} & \textbf{2025} & \textbf{2028} \\
 \hline
-Logement collectif & 560 & 320 & 260 \\
-Bureau & 280 & 200 & -- \\
-Enseignement primaire et secondaire & 240 & 200 & 140 \\
+Logement collectif (avec réseau de chaleur urbain) & 560 & 320 & 260 \\
+Logement collectif (autres cas) & 560 & 260 & 260 \\
+\hline
+Bureau (avec réseau de chaleur urbain) & 280 & 200 & 200 \\
+Bureau (autres cas) & 200 & 200 & 200 \\
+\hline
+Enseignement (réseau de chaleur urbain) & 240 & 200 & 140 \\
+Enseignement (autres cas) & 240 & 140 & 140 \\
 
 \end{tabular}
+
+\smallskip
+{\footnotesize Dernier palier en 2028 : pas de nouveau seuil $I_c$ énergie en 2031.}
 \end{table}
 
-Un outil en ligne pour l'ACV réglementaire et l'$I_c$ \textbf{Décarbone+} (AIA Environnement)\\
+Un outil en ligne pour l'ACV réglementaire et l'$I_c$ : \textbf{Décarbone+} (AIA Environnement)\\
 \texttt{https://www.decarbone-plus.com/}
 
 \section{Énergie}
 
 \subsection*{Énergie primaire}
-L'énergie primaire est une forme d'énergie disponible dans la nature avant toute transformation.\footfullcite{sdes-energie}
-\footnote{\texttt{https://www.statistiques.developpement-durable.gouv.fr/}} :
+L'énergie primaire est une forme d'énergie disponible dans la nature avant toute transformation. En France, la consommation d'énergie primaire se répartit ainsi\footfullcite{sdes-energie}\footnote{\texttt{https://www.statistiques.developpement-durable.gouv.fr/}} :
 \begin{itemize}
   \item 41\,\% de nucléaire
   \item 28\,\% de pétrole
-  \item 12\,\% de gaz naturel 
+  \item 12\,\% de gaz naturel
   \item 17\,\% d'énergies renouvelables et déchets (dont 1\,\% de déchets non renouvelables)
   \item 2\,\% de charbon.
 \end{itemize}
 
 \subsection*{Consommation d'énergie primaire}
-La consommation d'énergie primaire $C_{ep}$ (kWhep/(m$^2$.an)) est estimée pour le bâtiment et doit être inférieure à certains seuils, voir tableau \ref{tab:cep-seuils}
+La consommation d'énergie primaire $C_{ep}$ (kWhep/(m$^2$.an)) est estimée pour le bâtiment et doit être inférieure à certains seuils, voir tableau \ref{tab:cep-seuils}.
 
 \subsection*{Consommation d'énergie primaire non renouvelable}
-De même, la consommation d'énergie primaire non renouvelable $C_{ep,nr}$ (kWhep/(m$^2$.an)) doit être inférieure à un certain seuil. La RE 2020 distingue le $C_{ep}$ du $C_{ep_nr}$ pour favoriser l'utilisation d'énergie renouvelable, et assurer des bâtiments plus sobres en consommation d'énergie (ce n'est pas parce que l'énergie est renouvelable que l'on veut la gaspiller).
+De même, la consommation d'énergie primaire non renouvelable $C_{ep,nr}$ (kWhep/(m$^2$.an)) doit être inférieure à un certain seuil. La RE 2020 distingue le $C_{ep}$ du $C_{ep,nr}$ pour favoriser l'utilisation d'énergie renouvelable, et assurer des bâtiments plus sobres en consommation d'énergie (ce n'est pas parce que l'énergie est renouvelable que l'on veut la gaspiller).
 
 \begin{table}[htbp]
 \centering
@@ -143,12 +161,16 @@ De même, la consommation d'énergie primaire non renouvelable $C_{ep,nr}$ (kWhe
 Logement collectif & 85 & 70 \\
 Bureau & 85 & 75 \\
 Enseignement primaire & 72 & 65 \\
+Enseignement secondaire & 72 & 63 \\
 
 \end{tabular}
+
+\smallskip
+{\footnotesize Seuils constants sur toute la durée d'application de la RE 2020.}
 \end{table}
 
 \subsection*{Besoin bioclimatique}
-Le calcul du $B_{bio}$ RE2020 comprend les besoins en chauffage, en refroidissement et en éclairage du bâtiment.
+Le calcul du $B_{bio}$ RE 2020 comprend les besoins en chauffage, en refroidissement et en éclairage du bâtiment.
 Le $B_{bio}$ s'intéresse au bâti sans ses équipements.
 
 Le $B_{bio}$ s'intéresse à :
@@ -158,7 +180,7 @@ Le $B_{bio}$ s'intéresse à :
   \item la compacité
   \item les surfaces vitrées
   \item la protection solaire
-  \item l'inertie 
+  \item l'inertie
   \item la conception globale de l'enveloppe.
 \end{itemize}
 
@@ -169,12 +191,12 @@ Le $B_{bio}$ est une note en points, calculée pendant la conception du bâtimen
 
 Chaque heure, on compte l'écart entre la température du bâtiment et la température limite de confort.
 
-Le calcul des degrés-heures d'inconfort (DH) suit les étapes suivantes, et est illustré figure \ref{fig:dh}
+Le calcul des degrés-heures d'inconfort (DH) suit les étapes suivantes, et est illustré figure \ref{fig:dh}.
 
 \begin{enumerate}
-  \item La température extérieure est estimée à partir de fichiers météo prenant en compte des scénarios caniculaires
-  \item Un calcul de la température du bâtiment est effectué (simulation avec un logiciel spécialisé)
-  \item On regarde pour chaque heure si la température du bâtiment dépasse la température de confort, si oui on  compte de combien de degrés elle dépasse la température de confort.
+  \item La température extérieure est estimée à partir de fichiers météo prenant en compte des scénarios caniculaires.
+  \item Un calcul de la température du bâtiment est effectué (simulation avec un logiciel spécialisé).
+  \item On regarde pour chaque heure si la température du bâtiment dépasse la température de confort, si oui on compte de combien de degrés elle dépasse la température de confort.
 \end{enumerate}
 
 \begin{figure}
@@ -185,7 +207,7 @@ Le calcul des degrés-heures d'inconfort (DH) suit les étapes suivantes, et est
 \end{figure}
 
 \chapter{Conclusion sur la RE 2020}
-La RE 2020 est la réglementation environnementale en vigueur pour les projets neufs, elle se compose de 6 indicateurs qui doivent respecter les seuils (évolutifs). Ces 6 indicateurs sont regroupés en trois catégories : carbone, énergie et confort d'été comme illustré sur le schéma \ref{fig:20}
+La RE 2020 est la réglementation environnementale en vigueur pour les projets neufs, elle se compose de 6 indicateurs qui doivent respecter les seuils (évolutifs). Ces 6 indicateurs sont regroupés en trois catégories : carbone, énergie et confort d'été comme illustré sur le schéma \ref{fig:20}.
 
 \begin{figure}
     \centering

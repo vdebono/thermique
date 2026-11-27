@@ -1,21 +1,35 @@
 % =====================================================================
-\part{Thermique architecturale}
+\part{Thermique, architecture et projet}
 % =====================================================================
-Le titre de cette partie n'est peut-être pas le bon (il reste à trouver). L'objectif dans cette partie est de revenir au projet maintenant que les concepts physiques ont été présentés dans les parties précédentes. Ainsi il sera question de régime dynamique (prise en compte de l'évolution de la température au cours du temps) mais aussi de présenter davantage l'enveloppe (Notez que l'Enveloppe est un cours à part entière de Licence 3 à l'ENSAPL tout comme la conception bioclimatique, ils ne sont donc pas approfondi dans ce document) pour ensuite parler de confort des usagers et présenter les équipements usuels d'un bâtiment.
+Dans cette partie, l'objectif est de revenir au projet maintenant que les concepts physiques ont été présentés précédemment. Ainsi il sera question de régime dynamique (prise en compte de l'évolution de la température au cours du temps) mais aussi de présenter davantage l'enveloppe (Notez que l'Enveloppe est un cours à part entière de Licence 3 à l'ENSAPL tout comme la conception bioclimatique, ils sont donc présentés de façon introductive) pour ensuite parler de confort et présenter les équipements usuels d'un bâtiment.
 
 \chapter{Bâtiment}
 \section{Bilan énergétique}
-A écrire
+
+Le bilan énergétique d'un bâtiment compare ce qu'il perd et ce qu'il reçoit.
+En hiver, le bâtiment perd de la chaleur par ses parois via la conduction et par le renouvellement d'air via la ventilation, l'aération et les infiltrations. 
+Il reçoit des apports gratuits, qui sont les apports solaires et les apports internes (occupants, éclairage, appareils). 
+Le besoin de chauffage pour atteindre une température de confort correspond à la différence entre les pertes et les apports.
+Pour réduire les besoins, l'architecte peut soit diminuer les déperditions, soit augmenter les apports gratuits. 
+
+En été : l'air extérieur est plus chaud que l'air intérieur. Le bâtiment reçoit de la chaleur par ses parois via la conduction, par l'air chaud qui entre via la ventilation, l'aération et les infiltrations, et toujours par les apports solaires et les apports internes, qui deviennent indésirables. Il ne peut évacuer cette chaleur que lorsque l'air extérieur est plus frais, principalement la nuit.
+En été, on cherche à limiter les apports et à évacuer la chaleur stockée la nuit. L'isolation joue donc un rôle dans les deux saisons, alors que les apports solaires sont recherchés en hiver et à éviter en été.
+
 \section{Régime dynamique}
 Contrairement au régime permanent (étudié dans les chapitres précédents), le régime dynamique cherche à étudier la variation de température au cours du temps. Le régime dynamique est donc plus représentatif de ce qu'il se passe dans la vie d'un bâtiment à l’échelle de l'heure, de la journée ou de la saison.
-Le formalisme physique du régime dynamique n'est pas présenté dans ce cours mais sera manipulé en TD.
+La prise en compte du régime dynamique fait office d'une journée de TD, notament via l'analyse, tant en hiver qu'en été, du bâtiment 2226 de Baumschlager Eberle \url{https://baumschlager-eberle.com/werk/projekte/projekt/2226/}.\\
 
-Pour plus d'informations, le formalisme est présenté dans le chapitre 6 Manuel de performance énergétique des bâtiments\footfullcite{rouchier-manuel}.
+Le formalisme physique du régime dynamique n'est pas présenté dans ce cours mais pour plus d'informations il est présenté dans le chapitre 6 du Manuel de performance énergétique des bâtiments\footfullcite{rouchier-manuel}.
 
-\chapter{Enveloppe}
-A écrire
+La prise en compte du régime dynamique fait office d'une journée de TD dédié à la question 
+
+\section{Enveloppe}
+L'enveloppe désigne l'ensemble des parois qui séparent les espaces chauffés de l'extérieur (ou des espaces non chauffés) : murs, toiture, plancher bas et menuiseries. Elle assure plusieurs fonctions : isolation thermique, migration de la vapeur, étanchéité à l'air et à l'eau, apport de lumière et protection acoustique, en plus de jouer un rôle dans la qualité architecturale de par sa géométrie et matérialité.
+Sa performance dépend de la composition des parois et de la qualité des détails (continuité de l'isolant, traitement des ponts thermiques, etc). 
+L'Enveloppe faisant l'objet d'un cours à part entière en Licence 3 à l'ENSAPL, elle n'est pas approfondie ici.
 
 \chapter{Confort}
+\label{Confort}
 Le confort thermique dépend de six paramètres principaux : la température de l'air, la température des parois, l'humidité de l'air, la vitesse de l'air, l'activité des usagers et tenues vestimentaires.
 On peut représenter schématiquement un polygone de confort thermique sur le diagramme de l'air humide (voir figure \ref{Confort}). Ce polygone n'est pas tout à fait le même en hiver et en été, notamment parce que l'habillement change. On essayera de faire en sorte que l'air intérieur de nos projets reste dans ce polygone de confort toute l'année. Pour cela, on pourra utiliser des stratégies passives, par exemple l'ouverture des fenêtres la nuit en été pour aérer et faire baisser la température, ou les apports internes pour chauffer le bâtiment en hiver (détaillé dans le TD1). On pourra aussi utiliser des systèmes actifs : chauffage, climatisation, et ventilation mécanique (VMC) pour le renouvellement de l'air. La conception bioclimatique fait l'objet d'un autre cours à l'ENSAPL en Licence 3 et n'est pas détaillée ici. La conclusion de cette partie donne néanmoins quelques repères pour assurer un confort en été et en hiver sans nécessairement recourir à des systèmes actifs.
 \begin{figure}
@@ -29,17 +43,22 @@ On peut représenter schématiquement un polygone de confort thermique sur le di
 Crédit : Énergie plus\footfullcite{energieplus}}
     \label{fig:conf}
 \end{figure}
-\label{Confort}
+
 
 \section{Confort d'hiver}
-A détailler. Pour les curieux/impatients voir ADEME \href{https://librairie.ademe.fr/energies/7722-comment-passer-un-hiver-tout-confort--9791029726132.html}{\textit{Comment passer un hiver tout confort ?}}
+En hiver, la sensation de confort ne dépend pas uniquement de la température de l'air. En première approximation, la température ressentie est une moyenne entre la température de l'air et celle des parois qui nous entourent. Isoler l'enveloppe permet à la fois de réduire les déperditions tout en « réchauffant » les parois ce qui participe au confort.
+
+Les courants d'air et l'humidité rentrent égalemet en compte dans le confort. On cherchera à limiter les infiltrations et à maitenir une humidité intérieure relative entre 40 et 60\,\%.
+Pour plus d'informations, voir ADEME \href{https://librairie.ademe.fr/energies/7722-comment-passer-un-hiver-tout-confort--9791029726132.html}{\textit{Comment passer un hiver tout confort ?}}
 
 \section{Confort d'été}
-A détailler. Pour les curieux/impatients voir ADEME \href{https://librairie.ademe.fr/batiment/7208-comment-garder-son-logement-frais-tout-l-ete--9791029726705.html}{\textit{Comment garder son logement frais tout l'été ?}}
+En été, l'enjeu est d'éviter que la chaleur ne s'accumule dans le bâtiment. On cherchera d'abord à limiter les apports (protections solaires extérieures, isolation, limitation des apports internes), puis à stocker la chaleur restante dans des matériaux lourds côté intérieur (inertie), pour l'évacuer la nuit, lorsque l'air extérieur est plus frais (surventilation nocturne). Pour plus d'informations, voir ADEME \href{https://librairie.ademe.fr/batiment/7208-comment-garder-son-logement-frais-tout-l-ete--9791029726705.html}{\textit{Comment garder son logement frais tout l'été ?}}
 
-\subsection*{La végétation}
-A écrire
-\subsection*{Les brasseurs d'air}
+\subsection*{Végétation}
+La végétation participe au confort d'été de deux façons. Tout d'abord, en créant de l'ombre : Les feuillus  protègent une façade en été et laissent passer le soleil en hiver (une fois les feuilles perdues). Ensuite, les plantes rejettent de la vapeur d'eau (l'évapotranspiration) : pour s'évaporer, cette eau prélève de l'énergie à l'air ambiant, qui se rafraîchit (même principe que la transpiration). 
+La végétation contribue ainsi à réduire les îlots de chaleur urbains, à l'échelle de la parcelle comme du quartier.
+
+\subsection*{Brasseurs d'air}
 Un brasseur d'air ne fait pas baisser la température de l'air, mais le met en mouvement. Ce « courant d'air » refroidit la peau de deux façons. D'une part, il évacue la chaleur de la peau par convection forcée, tant que l'air est plus froid que la peau. D'autre part, il remplace en permanence l'air humide au contact de la peau par un air plus sec, ce qui accélère l'évaporation de la transpiration. Pour s'évaporer, l'eau change d'état et prélève de l'énergie thermique sur la peau : la peau se refroidit et nous avons moins chaud, sans que la température ambiante ait baissé. Le confort dépend donc de la vitesse de circulation de l'air. On peut retenir, en ordre de grandeur, qu'une vitesse d'air de 1\,m/s correspond à une température ressentie inférieure de 2 à 4\,°C à la température de l'air\footfullcite{song2021airvelocity}. Cet effet diminue lorsque l'air est très humide ou lorsque sa température se rapproche de celle de la peau. La figure \ref{fig:confortvent} illustre schématiquement le confort en fonction de la vitesse de l'air.
 \begin{figure}
     \centering
@@ -51,12 +70,48 @@ Pour aller plus loin, voir les études de l'ADEME\footfullcite{ademe-brasse2024}
 
 Pour aller plus loin sur l'historique du diagramme de l'air humide (ou diagramme psychrométrique) et la notion de confort \footfullcite{izard-kacala-diagramme}.\\
 Diagramme de l'air humide en ligne \url{https://drajmarsh.bitbucket.io/psychro-chart2d.html}
+
 \chapter{Équipements}
 
+Les équipements (ventilation, chauffage, climatisation) ne sont pas le seul moyen d'assurer le confort des usagers. Avant d'y recourir, de nombreuses solutions passives permettent de s'en passer en partie, voire totalement :
+\begin{itemize}
+  \item \textbf{Ventiler naturellement} : aération par les fenêtres, ventilation traversante entre deux façades, ou tirage thermique (l'air chaud monte et s'évacue en partie haute, aspirant de l'air plus frais en partie basse).
+  \item \textbf{Occulter} : volets, persiennes, stores et rideaux épais limitent les apports solaires en été et les pertes par les vitrages la nuit en hiver.
+  \item \textbf{Organiser les espaces} : placer des espaces tampons non chauffés côté nord ou côté rue pour protéger les pièces de vie.
+  \item \textbf{Utiliser la végétation et l'eau} : ombrage, évapotranspiration, fontaines et bassins rafraîchissent l'air en été.
+  \item \textbf{Adapter les usages} : s'habiller selon la saison, chauffer à 19\,°C, aérer aux heures fraîches, déplacer certaines activités dans les pièces les plus confortables.
+\end{itemize}
+
+Les équipements présentés dans ce chapitre viennent compléter une conception déjà performante, et non compenser ses défauts.
+
 \section{Ventilation mécanique contrôlée (VMC)}
+La ventilation renouvelle l'air intérieur pour évacuer l'humidité, le CO$_2$ et les polluants produits par les occupants et les matériaux. Elle peut être naturelle (via l'ouverture des fenêtres ou au tirage thermique) ou mécanique via des équipements.
+Une VMC extrait l'air dans les pièces humides (cuisine, salle de bain) tandis que l'air neuf entre par les pièces sèches (séjour, chambres).
+On distingue :
+\begin{itemize}
+  \item la \textbf{VMC simple flux} : l'air neuf entre par des entrées d'air en menuiserie, sans préchauffage. En version hygroréglable, les débits s'adaptent à l'humidité de l'air ;
+  \item la \textbf{VMC double flux} : l'air neuf est insufflé mécaniquement et passe par un échangeur thermique, où il récupère une partie de la chaleur de l'air extrait.
+\end{itemize}
 
 \section{Chauffage}
+Un système de chauffage assure deux fonctions : produire la chaleur, puis la transmettre à la pièce. Dans un chauffage central, ces deux fonctions sont séparées : un générateur (chaudière, pompe à chaleur) chauffe de l'eau ou de l'air, qui est ensuite distribué jusqu'aux émetteurs. Dans un chauffage indépendant (radiateur électrique, poêle), un même appareil produit et émet la chaleur.
 
+La chaleur peut être produite de trois façons :
+\begin{itemize}
+  \item \textbf{Par combustion} : un combustible (gaz, fioul, bois, granulés) est brûlé. Dans une chaudière, cette chaleur sert à chauffer de l'eau, distribuée ensuite vers les émetteurs. Dans un poêle, elle est émise directement dans la pièce.
+  \item \textbf{Par effet Joule} : une résistance transforme l'électricité en chaleur, directement dans l'émetteur (convecteur, radiateur ou plancher électrique). C'est peu coûteux à installer, mais plus coûteux à l'usage.
+  \item \textbf{Par pompe à chaleur (PAC)} : la chaleur n'est pas produite mais prélevée dans l'air extérieur, le sol ou l'eau, puis restituée à l'intérieur. Une PAC fournit environ 2 à 4 fois plus de chaleur qu'elle ne consomme d'électricité, et peut être réversible (climatisation).
+\end{itemize}
+
+Les émetteurs transmettent la chaleur à la pièce par convection et par rayonnement, dans des proportions variables. Du plus convectif au plus rayonnant :
+\begin{itemize}
+  \item \textbf{Le soufflage d'air chaud} (PAC air/air, ventilo-convecteurs, centrale de traitement d'air) : l'air chauffé est soufflé dans la pièce par convection forcée. C'est réactif, mais cela peut créer des courants d'air et du bruit.
+  \item \textbf{Les convecteurs} : ils chauffent presque uniquement l'air, par convection naturelle. L'air chaud monte et s'accumule en partie haute (stratification), d'où une sensation de « tête chaude, pieds froids ».
+  \item \textbf{Les radiateurs} (à eau ou électriques à inertie) : ils chauffent l'air par convection naturelle et rayonnent en partie. Ils sont historiquement placés sous les fenêtres pour compenser l'effet de paroi froide (voir chapitre~\ref{chap:convection}).
+  \item \textbf{Le plancher chauffant} (ou les murs et plafonds chauffants) : une grande surface à basse température rayonne vers les occupants. La chaleur est homogène et la stratification faible, mais la forte inertie rend le système lent à réagir. Il est bien adapté aux PAC, plus efficaces à basse température.
+  \item \textbf{Les panneaux rayonnants et les poêles} : ils chauffent principalement par rayonnement les personnes et les surfaces situées face à eux.
+\end{itemize}
+\textbf{Plus un émetteur chauffe par rayonnement et à basse température, plus le confort est homogène}, car il chauffe aussi les parois et limite la stratification de l'air.
 \section{Climatisation}
 
 La climatisation consomme de l'énergie, utilise des fluides frigorigènes qui sont souvent de puissants gaz à effet de serre et rejette de la chaleur à l'extérieur, ce qui renforce les îlots de chaleur urbains. Avant de l'envisager, il faut donc d'abord réduire le besoin de froid grâce à la conception architecturale. Les voici par ordre d'importance :
@@ -72,9 +127,10 @@ Ces leviers sont des leviers d'adaptation ; il est bien évidemment essentiel de
 
 Lorsque ces 5 leviers ne suffisent plus à apporter un confort suffisant, il peut être nécessaire de recourir à une climatisation active. Les avoir mis en place au préalable permet au projet de ne pas se réchauffer en excès, et donc d'assurer une utilisation « raisonnée » de la climatisation. Dans des projets, si la climatisation est assurée par une pompe à chaleur réversible, utilisée à la fois pour le froid en été et pour le chauffage en hiver, son impact global peut être réduit, notamment si elle remplace un système de chauffage plus émetteur. Il faut cependant rester vigilant à l'effet rebond : un équipement disponible a tendance à être davantage utilisé.
 
-Pour aller plus loin sur la climatisaion, voir la vidéo du Réveilleur (Rodolphe Mayer) \footfullcite{reveilleur-climatisation}\\
+Pour aller plus loin sur la climatisation, voir la vidéo du Réveilleur (Rodolphe Mayer) \footfullcite{reveilleur-climatisation}\\
+
 \section{Réseaux de chaleur collectifs}
-Les réseaux de chaleur sont des installations qui distribuent de la chaleur à plusieurs usagers, à partir d'une ou plusieurs unités de production (chaufferies), via des canalisations. De même il existe des réseaux de froid, qui fonctionnent sur le même principe à partir de centrales de froid\footnote{Un réseau de froid ne produit pas de froid à proprement parler : il extrait la chaleur des bâtiments et l'évacue ailleurs.}. La chaleur distribuée est principalement utilisée pour le chauffage des bâtiments et la production d'eau chaude sanitaire. Le réseau de chaleur est un système de chauffage à l'échelle d'un quartier ou d'une ville. Il permet de mutualiser des sources d'énergie difficiles à exploiter à l'échelle d'un seul bâtiment : géothermie, biomasse ou chaleur de récupération (incinération des déchets, industrie, data centers...)
+Les réseaux de chaleur sont des installations qui distribuent de la chaleur à plusieurs usagers, à partir d'une ou plusieurs unités de production (chaufferies), via des canalisations. De même, il existe des réseaux de froid, qui fonctionnent sur le même principe à partir de centrales de froid\footnote{Un réseau de froid ne produit pas de froid à proprement parler : il extrait la chaleur des bâtiments et l'évacue ailleurs.}. La chaleur distribuée est principalement utilisée pour le chauffage des bâtiments et la production d'eau chaude sanitaire. Le réseau de chaleur est un système de chauffage à l'échelle d'un quartier ou d'une ville. Il permet de mutualiser des sources d'énergie difficiles à exploiter à l'échelle d'un seul bâtiment : géothermie, biomasse ou chaleur de récupération (incinération des déchets, industrie, data centers, etc.)
 
 \subsection*{Réseaux de chaleurs}
 Dans la métropole de Lille, 5 réseaux de chaleurs desservent une partie des communes de la métropole \footfullcite{mel-reseaux-chaleur} avec les mix énergétique ci dessous.
@@ -82,23 +138,24 @@ Dans la métropole de Lille, 5 réseaux de chaleurs desservent une partie des co
 \begin{figure}
     \centering
     \includegraphics[width=0.5\linewidth]{figures/MEL.png}
-    \caption{Mix énergétique des 5 réseaux de chaleurs de la MEL, issu de \url{https://www.lillemetropole.fr/les-reseaux-de-chaleur-urbains}}
+    \caption{Mix énergétique des 5 réseaux de chaleur de la MEL, issu de \url{https://www.lillemetropole.fr/les-reseaux-de-chaleur-urbains}}
     \label{fig:mel}
 \end{figure}
 
-\subsection*{Réseaux de froids}
-Exemple avec le réseaux de froid de Paris. 
+\subsection*{Réseaux de froid}
+Exemple avec le réseau de froid de Paris. 
 Vidéos par Brut \textit{Sous Paris : la plus grande clim' d’Europe marche à l'eau de Seine}\url{https://www.brut.media/fr/videos/environnement/changement-climatique/sous-paris-la-plus-grande-clim-d-europe-marche-a-l-eau-de-seine}
 
-\chapter{Conclusion et «guide» pour le confort d'hiver et d'été}
+\chapter{Conclusion et « guide » pour le confort d'hiver et d'été}
 Le confort thermique dépend de six paramètres principaux : la température de l'air, la température des parois, l'humidité de l'air, la vitesse de l'air, l'activité des usagers et tenues vestimentaires.\\
 Pour synthétiser, afin d'assurer le confort des usagers en hiver tout en limitant les besoins de chauffage, il est nécessaire de :
 \begin{enumerate}
     \item Capter les apports solaires gratuits
-    \item Privilégié une volumétrie compacte
+    \item Privilégier une volumétrie compacte
     \item Isoler thermiquement l'enveloppe des espaces chauffés de manière continue (toiture, murs, plancher bas et menuiseries performantes)
     \item Traiter les ponts thermiques
     \item Assurer l'étanchéité à l'air de l'enveloppe pour limiter les infiltrations
+    \item Maitriser le renouvellement de l'air, pour éviter la condensation
     \item Mettre en œuvre une stratégie d'inertie thermique pour stocker les apports solaires et internes
 \end{enumerate}
 Pour synthétiser, afin d'assurer le confort des usagers en été, avant d'envisager la climatisation, il est nécessaire de :

@@ -35,10 +35,10 @@ La conductivité thermique, notée $\lambda$, est la quantité d'énergie traver
   \item C'est une caractéristique intrinsèque des matériaux homogènes.
 \end{itemize}
 
-\subsection*{La conduction en architecture}
+\subsection*{Conduction en architecture}
 Comprendre la conduction aide à concevoir des parois qui limitent la propagation de la chaleur par conduction et évite de trop réchauffer ou refroidir le bâtiment.
 
-Pour cela, on utilise des isolants thermiques (qui conduisent peu la chaleur). Les matériaux isolants sont généralement des matériaux qui contiennent de l'air emprisonné dans le matériau. Cet air emprisonné limite la conduction puisque les particules sont plus espacées dans un gaz que dans un solide (le transfert thermique par conduction est donc réduit), Un isolant emprisonne l’air pour l’empêcher de circuler. Les isolants sont donc souvent des matériaux assez légers, tels que des laines ou des mousses.
+Pour cela, on utilise des isolants thermiques (qui conduisent peu la chaleur). Les matériaux isolants sont généralement des matériaux qui contiennent de l'air emprisonné dans le matériau. Cet air emprisonné limite la conduction puisque les particules sont plus espacées dans un gaz que dans un solide (le transfert thermique par conduction est donc réduit). Un isolant emprisonne l’air pour l’empêcher de circuler. Les isolants sont donc souvent des matériaux assez légers, tels que des laines ou des mousses.
 
 \section{Loi de Fourier}
 
@@ -65,11 +65,8 @@ En 1D, dans une paroi chaude d'un côté et froide de l'autre, quand les tempér
 \begin{equation}
   \varphi = \frac{\lambda}{e}\,\Delta T
 \end{equation}
-
 avec :
 $\varphi$ la densité de flux thermique en watts par mètre carré (W/m$^2$), $\lambda$ la conductivité thermique en watts par mètre kelvin (W/m.K), $\Delta T$ l'écart de température en kelvins (K) et $e$ l'épaisseur de la paroi en mètres (m).
-
-
 
 Le flux de chaleur est donc proportionnel à la différence de température ($\Delta T$), inversement proportionnel à l'épaisseur ($e$) et dépendant du matériau ($\lambda$ étant différent pour chaque matériau).
 
@@ -127,14 +124,12 @@ avec $S$ la surface totale de la paroi et $S_n$ la surface occupée par le maté
 
 \section{Ponts thermiques}
 
-\subsection*{Définition}
-\textbf{Un pont thermique est une zone de l'enveloppe où la résistance thermique est plus faible, provoquant une concentration du flux thermique et des déperditions supplémentaires}\footnote{Énergie Plus : \texttt{https://energieplus-lesite.be/theories/enveloppe9/autres-phenomenes-thermiques/ponts-thermiques-d3//}}.
+Un pont thermique est une zone de l'enveloppe où la résistance thermique est plus faible, provoquant une concentration du flux thermique et des déperditions supplémentaires\footnote{Énergie Plus : \texttt{https://energieplus-lesite.be/theories/enveloppe9/autres-phenomenes-thermiques/ponts-thermiques-d3//}}.
 
 C'est une zone où la chaleur « contourne » l'isolation et circule plus facilement.
-
 \textbf{Un pont thermique est un chemin préférentiel pour la chaleur.}
 
-\subsection*{Exemples, voir Figure \ref{fig:pont}}
+Les ponts thermiques se présentent souvent à la jonction de plusieurs éléments (voir Figure \ref{fig:pont}), notamment :
 \begin{itemize}
   \item Entre mur et sol
   \item Entre mur et plancher intermédiaire
@@ -144,16 +139,17 @@ C'est une zone où la chaleur « contourne » l'isolation et circule plus facile
   \item Au niveau d'une menuiserie
 \end{itemize}
 
-\begin{figure}
+\begin{figure}[h]
     \centering
     \includegraphics[width=1\linewidth]{figures/Ponthermique.pdf}
     \caption{Exemples de ponts thermiques}
     \label{fig:pont}
 \end{figure}
 
-\subsection*{Conséquences}
+\newpage
+les conséquences d'un pont thermique sont les suivantes :
 \begin{itemize}
-  \item \textbf{Pertes de chaleur importantes.} Un pont thermique peut représenter 20\,\% des pertes totales d'un bâtiment mal conçu.
+  \item \textbf{Pertes de chaleur importantes.}L'ensemble des ponts thermiques peuvent représenter 20\,\% des pertes totales d'un bâtiment.
   \item \textbf{Inconfort.} Même si l'air de la pièce est à 20\,°C, si un point de la paroi est à 14\,°C il peut y avoir une sensation de froid.
   \item \textbf{Condensation et moisissures.} Une zone froide favorise la condensation. Si la température de surface descend sous la température de rosée, il y a condensation dans la paroi.
   \item \textbf{Dégradation des matériaux.} L'humidité peut entraîner l'apparition de champignons et fortement dégrader des isolants ou les peintures.
@@ -178,11 +174,10 @@ Il conviendra alors de le solutionner et, le cas échéant, de s'assurer qu'il n
 \begin{itemize}
   \item Une ITE aura tendance à être plus performante qu'une ITI car elle permettra une continuité de l'isolation sur tout le pourtour du bâtiment et évitera la plupart des ponts thermiques.
   \item L'ITE a également l'avantage de ne pas réduire la surface habitable dans le cas de rénovations.
-  \item Pour le confort d'été, on préférera avoir des matériaux lourds à l'intérieur.
+  \item Pour le confort d'été, on préférera avoir des matériaux lourds à l'intérieur (donc l'isolant à l'extérieur).
 \end{itemize}
 
-\paragraph{Inconvénients}
-Afin d'assurer la continuité de l'isolation, certains points peuvent être compliqués à traiter :
+\paragraph{Inconvénients} Pour assurer la continuité de l'isolation, certains points peuvent être compliqués à traiter :
 \begin{itemize}
   \item les balcons
   \item la jonction plancher bas / mur extérieur
@@ -201,6 +196,7 @@ Afin d'assurer la continuité de l'isolation, certains points peuvent être comp
 \begin{itemize}
   \item Beaucoup de ponts thermiques.
   \item Perte de surface de plancher.
+  \item Peu d'inertie.
 \end{itemize}
 
 
@@ -212,11 +208,12 @@ L'isolation d'une structure à ossature (type poteaux-poutres) se fait bien souv
 L'isolation en toiture représente près de 30\,\% des pertes de chaleur. Il existe de nombreuses  techniques différentes pour isoler tous les types de toitures : combles habités ou perdus, toitures plates, terrasses, végétalisées, etc. Il est important de chercher la méthode la plus adaptée au projet.
 
 \subsection*{Autres solutions}
-On trouvera encore bien d'autres solutions d'isolation, plus ou moins performantes, plus ou moins coûteuses, plus ou moins écologiques, etc. On peut par exemple citer :
+On trouvera encore d'autres solutions d'isolation, plus ou moins performantes, plus ou moins coûteuses, plus ou moins écologiques, et qui dépendent du programme de l'ouvrage. On peut par exemple citer :
 \begin{itemize}
   \item le double mur 
   \item les panneaux « sandwichs » 
   \item les isolants minces
+  \item les murs suffisamment épais ne nécessitant pas d'isolant
 \end{itemize}
 
 % =====================================================================
@@ -232,14 +229,10 @@ La convection concerne les liquides et les gaz (les fluides). Il y a un déplace
 \subsection*{La convection naturelle}
 La convection naturelle intervient lorsque seule la différence de température provoque le mouvement du fluide. Au contact d'un objet chaud, la température de l'air augmente et sa densité diminue. On observe donc une poussée de l'air chaud par l'air froid vers le haut (poussée d'Archimède), qui produit alors un courant ascendant.
 Cette masse d'air chaud emporte avec elle une partie de la chaleur cédée par l'objet chaud.
-Le processus se poursuit, car de l'air froid vient remplacer l'air chaud, etc.
-
-\textbf{La convection naturelle : le différentiel de température provoque le mouvement.}
+Le processus se poursuit, car de l'air froid vient remplacer l'air chaud, etc. \textbf{le différentiel de température provoque le mouvement.}
 
 \subsection*{La convection forcée}
-La convection forcée a lieu lorsque le fluide est mis en mouvement par un phénomène extérieur, comme un ventilateur, une pompe, un compresseur, le vent, etc.
-
-\textbf{La convection forcée : le mouvement est forcé.}
+La convection forcée a lieu lorsque le fluide est mis en mouvement par un phénomène extérieur, comme un ventilateur, une pompe, un compresseur, le vent, etc. \textbf{le mouvement est forcé.}
 
 
 \section{Coefficients de convection}
@@ -297,9 +290,7 @@ $R_{se}$ & 0,04 & 0,04 & 0,04 \\
 \subsection*{Stratification de l'air}
 La stratification de l'air est la formation de couches (strates) d'air de températures distinctes.
 
-La plupart des fluides ont une masse volumique qui diminue avec la température : si un fluide a une température inhomogène, en présence de la gravité, la partie chaude du fluide monte au-dessus de la partie froide.
-
-\textbf{L'air chaud monte et l'air froid descend.}
+La plupart des fluides ont une masse volumique qui diminue avec la température : si un fluide a une température inhomogène, en présence de la gravité, la partie chaude du fluide monte au-dessus de la partie froide. \textbf{L'air chaud monte et l'air froid descend.}
 
 On observe une variation de température moyenne de 0,5\,°C par mètre\footfullcite{said1995}.
 
@@ -309,41 +300,42 @@ L'air froid descend au contact des parois froides. Dans le bâtiment, il s'agit 
 Pour réduire les pertes de chaleur par les fenêtres, le double vitrage est majoritairement utilisé depuis la fin des années 1970, mais il a été théorisé dès 1822 \footfullcite{fourier1822}
 
 \subsection*{Chauffage par convection naturelle}
-Les radiateurs reposent en partie sur la convection naturelle.
+Certains radiateurs reposent sur la convection naturelle.
 
 Ils sont historiquement placés sous la fenêtre, pour:
 \begin{itemize}
-  \item gain de place 
-  \item « rideau d'air chaud » qui vient compenser l'effet de paroi froide de la vitre, et s'oppose au flux d'air descendant
-  \item évite la condensation autour de la menuiserie
+  \item Gagner de la place.
+  \item Créer un rideau d'air chaud.
+  \item Éviter la condensation.
 \end{itemize}
-Ils peuvent être placés « n'importe où » sur des constructions récentes, après réflexions.
+Ils peuvent être placés « n'importe où » sur des constructions récentes.
 % [Figure : radiateur électrique]
 
 \subsection*{Convection forcée}
-Les brasseurs d'air ou les VMC (ventilation mécanique contrôlée) reposent sur la convection forcée.
+Les brasseurs d'air ou les VMC (ventilation mécanique contrôlée) créent de la convection forcée.
 
 \subsection*{Infiltration et étanchéité à l'air}
 Le vent crée une convection forcée à travers les défauts du bâtiment :
 \begin{itemize}
-  \item fissures
-  \item prises électriques
-  \item jonctions des menuiseries
-  \item toitures
+  \item Fissures
+  \item Prises électriques
+  \item Jonctions des menuiseries
+  \item Toitures
 \end{itemize}
 Les pertes énergétiques par infiltration et une mauvaise étanchéité peuvent représenter 30\,\% des déperditions totales d'un bâtiment \footfullcite{ademe-batiments}.
 
 % =====================================================================
+\newpage
 \chapter{Rayonnement}
 \label{chap:rayonnement}
 
 Le rayonnement est un mode de transfert de chaleur par onde électromagnétique. Ces ondes électromagnétiques transportent de l’énergie et n'ont besoin d'aucun milieu pour se propager : le rayonnement est le seul transfert de chaleur qui fonctionne dans le vide.
 
-\section{Le soleil}
+\section{Soleil}
 
 Le soleil est un réacteur à fusion nucléaire vieux d’environ 5 milliards d'années. Par un processus de transformation d'hydrogène en hélium, il émet d'énormes quantités d'énergie dans l'espace. Ces radiations s'échappent dans toutes les directions et voyagent à travers l'espace à la vitesse constante de 300\,000\,km/s, que l'on appelle vitesse de la lumière. Après avoir parcouru 150 millions de km, l'irradiation solaire arrive à l'extérieur de l'atmosphère de la Terre avec une puissance de 1\,360\,W/m$^2$ : on l'appelle la constante solaire.
 
-\subsection*{Le système solaire}
+\subsection*{Système solaire}
 \begin{itemize}
   \item Rayon du Soleil : 696\,342\,km.
   \item Rayon de la Terre : 6\,378\,km.
@@ -353,13 +345,13 @@ Le soleil est un réacteur à fusion nucléaire vieux d’environ 5 milliards d'
 % [Figures : distance et tailles Terre / Soleil à l'échelle]
 La distance Terre soleil est tellement grande que le rayonnement solaire peut être considéré comme étant des rayons parallèles.
 
-\subsection*{Le cycle jour nuit}
+\subsection*{Cycle jour nuit}
 La rotation de la Terre sur elle-même autour de l'axe des pôles géographiques entraîne un cycle jour nuit. \textbf{L'apport solaire dépend de l'heure de la journée.}
 
-\subsection*{Les saisons}
+\subsection*{Saisons}
 L'axe de rotation de la Terre est incliné sur l'écliptique en moyenne de 23°. Cette inclinaison est la cause des saisons. \textbf{L'apport solaire dépend de la période de l'année.}
 
-\section{Le rayonnement électromagnétique}
+\section{Rayonnement électromagnétique}
 
 \subsection*{Principe}
 Le rayonnement est un mode d'échange d'énergie par émission et absorption de radiations électromagnétiques. L'échange thermique par rayonnement se fait suivant le processus suivant :
@@ -388,13 +380,13 @@ Les corps rayonnent en fonction de leur température\footfullcite{stefan1879} :
 \begin{equation}
   P = \sigma T^4
 \end{equation}
-avec $P$ la puissance surfacique (W/m$^2$), $\sigma$ la constante de Stefan  Boltzmann (W/m$^2$.K$^4$) et $T$ la température (K).
+avec $P$ la puissance surfacique (W/m$^2$), $\sigma$ la constante de Stefan Boltzmann (W/m$^2$.K$^4$) et $T$ la température (K).
 
 \section{Les apports solaires}
 
 Le soleil rayonne, mais seulement une partie de ce rayonnement arrive à la surface de la Terre\footfullcite{energieplus-ensoleillement}
 
-Au milieu du jour, le Soleil est au-dessus de nos têtes, et ses rayons ont une faible épaisseur d'atmosphère à traverser. Au début et à la fin de la journée, le Soleil est bas sur l'horizon, la traversée de l'atmosphère est longue. Au coucher du Soleil, les rayons sont suffisamment affaiblis pour permettre à l'œil humain de fixer le soleil sans trop d'éblouissement.
+Au milieu du jour, le Soleil est haut dans le ciel, et ses rayons ont une faible épaisseur d'atmosphère à traverser. Au début et à la fin de la journée, le Soleil est bas sur l'horizon, la traversée de l'atmosphère est longue. Au coucher du Soleil, les rayons sont suffisamment affaiblis pour permettre à l'œil humain de fixer le soleil sans trop d'éblouissement.
 
 \textbf{Le rayonnement solaire reçu sur une surface varie donc au cours du temps en fonction de la position du soleil et de la couverture nuageuse.}
 
@@ -407,23 +399,29 @@ La puissance solaire maximale à la surface de la Terre est d'environ 1\,000\,W/
 \end{itemize}
 
 Les figures \ref{fig:altitude} et \ref{fig:eliodo} illustrent les altitudes du soleil respectivement en fonction de l'heure de la journée et de l'azimut, elles ont été générées avec l'outil d'AREP angle solaire\footnote{\url{https://lhypercube.arep.fr/angles_solaires/}} accessible en ligne\footnote{La boîte à outils complète d'AREP : \url{https://lhypercube.arep.fr/toolbox/}}
-\begin{figure}
+\begin{figure}[htbp]
+  \centering
+  \begin{minipage}[t]{0.48\linewidth}
     \centering
-    \includegraphics[width=0.5\linewidth]{figures/s1.png}
-    \caption{Altitudes du soleil à Lille en fonction de l'heure et la période de l'année}
+    \includegraphics[height=5cm]{figures/s1.png}
+    \caption{Altitudes du soleil à Lille en fonction de l'heure et de la période de l'année}
     \label{fig:altitude}
-\end{figure}
-
-\begin{figure}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.48\linewidth}
     \centering
-    \includegraphics[width=0.7\linewidth]{figures/s2.png}
-    \caption{Héliodon : Altitude du soleil à Lille en fonction de l'azimut et de la période de l'année}
-    \label{fig:eliodo}
+    \includegraphics[height=5cm]{figures/s2.png}
+    \caption{Héliodon : altitude du soleil à Lille en fonction de l'azimut et de la période de l'année}
+    \label{fig:heliodon}
+  \end{minipage}
 \end{figure}
 
-\section{Le rayonnement dans le bâtiment}
+\section{Rayonnement dans le bâtiment}
 \subsection*{Calcul du rayonnement}
-Les rayonnements sont des modes d'échanges d'énergie qui sont complexes à calculer (notamment de par la présence de $T^4$) Il n'est bien évidemment pas nécessaire de savoir les calculer en tant qu’architectes. Les trois équations suivantes sont juste présentées à titre d'exemple et d'illustration.
+
+Les rayonnements sont des modes d'échanges d'énergie qui sont complexes à calculer (notamment en raison de la présence de $T^4$) Il n'est bien évidemment pas nécessaire de savoir les calculer en tant qu’architectes. Précisons que les coefficients $h_i, h_e$ donnant lieu aux résistances superficielles $R_{si} R_{se}$ vues dans le chapitre précédent, encapsulent à la fois la convection et le rayonnement pour éviter des calculs complexes lors des transferts de chaleur au sein de parois. Bien que tous les corps rayonnent, l'architecte s’intéressera davantage au rayonnement solaire au moment de la conception de son projet afin de profiter des apports solaires pour chauffer l'hiver, et cherchera à s'en protéger l'été.
+
+\underline{Les trois équations suivantes sont juste présentées à titre d'exemple et d'illustration.}
+
 D'après la loi de Stefan Boltzmann, la densité de flux rayonnée est :
 \begin{equation}
   \varphi_{\mathrm{rayonnement}} = \varepsilon\,\sigma\left(T_S^4 - T_a^4\right)
@@ -443,7 +441,7 @@ Rayonnement du soleil + rayonnement du ciel = rayonnement de la surface + convec
 \end{equation}
 Avec : $\alpha$ l'absorptivité de la surface. $G$ : irradiance solaire incidente sur la paroi (W/m$^2$). $\varepsilon$ l'émissivité thermique de la surface dans l'infrarouge. $\sigma$ la constante de Stefan Boltzmann (W/m$^2$.K$^4$). $T_{\mathrm{ciel}}$ la température radiative équivalente du ciel (K). $T_{\mathrm{surface}}$ la température de surface extérieure de la paroi (K). $T_{\mathrm{ext}}$ la température de l'air extérieur (K). $h_e$ le coefficient d'échange convectif extérieur (W/m$^2$.K). $T_{si}$ la température de surface intérieure (K). $R_{\mathrm{paroi}}$ la résistance thermique surfacique de la paroi (m$^2$.K/W).
 
-\subsection*{Le vitrage}
+\subsection*{Vitrage}
 Le facteur solaire d'un vitrage (FS) permet de caractériser les performances solaires d'une fenêtre et sa capacité à contrôler le passage du rayonnement solaire au travers du vitrage.
 
 Quand un rayonnement solaire frappe un vitrage, une partie de celui-ci est réfléchie, une partie est transmise directement au travers du vitrage et une partie est absorbée par le vitrage. La partie absorbée par le vitrage est ensuite partagée en une partie réémise par le vitrage vers l'intérieur et une partie réémise vers l'extérieur.
@@ -456,16 +454,22 @@ Le facteur solaire du vitrage est défini par la fraction du rayonnement solaire
 
 Le FS d'un vitrage est fourni par le fabricant, et on privilégiera certaines performances en fonction du projet.
 
-\subsection*{Les protections solaires}
-À écrire
-% [Figures : casquettes, végétation caduque, coupe Atelier Architecture verte (zénith 21 décembre / 21 juin)]
+\subsection*{Protections solaires}
+Les protections solaires permettent de bloquer le rayonnement et donc limiter les apports solaires. Dans le bâtiment, on essayera de limiter ces apports solaires en été tout en les conservant en hiver. On distingue les protections fixes (casquettes, débords de toiture, brise-soleil) des protections mobiles (volets, stores, persiennes).
+\textbf{Une protection solaire extérieure est toujours plus efficace qu'une protection intérieure} : le rayonnement est arrêté avant d'avoir traversé le vitrage.
+Au sud, une casquette horizontale peut suffire car le soleil d'été est haut (rappel figure \label{fig:altitude} sur le repérage du soleil=).
+Plus d'information sur \url{https://energieplus-lesite.be/techniques/enveloppe7/composants-de-l-enveloppe/protections-solaires/protections-exterieures/}
+
 
 \subsection*{Conception}
-À écrire
-% [Figures : course solaire dans un logiciel de modélisation ; carte d'irradiation cumulée]
+Dès l'esquisse, on peut en tant qu'architecte, étudier la course du soleil sur son site  de projet afin d'identifier les façades les plus exposées mais aussi les masques (bâtiments voisins, relief, végétation). 
+Les cartes d'irradiation cumulée permettent de visualiser l'énergie solaire reçue par chaque surface sur une période donnée. Ces outils aident à placer les ouvertures, les espaces tampons et les protections solaires, sans calcul complexe.
 
 \subsection*{Effets indésirables}
-À écrire, Exemple : The Walkie-Talkie (Londres), Rafael Viñoly, Adamson Associates Architects, 2014.
+Le rayonnement solaire peut aussi se réfléchir et être concentré par la géométrie d'un bâtiment. C'est le cas de la tour 20 Fenchurch Street, dite \textit{Walkie-Talkie} (Londres, Rafael Viñoly, 2014). En 2013, sa façade vitrée concave a concentré les rayons du soleil vers la rue et a entraîné la fonte des éléments en plastique d'une voiture. Les Anglais s'en sont amusés et on peut regarder des minis reportages où ils essayent de faire cuire des œufs grâce à l’énergie du rayonnement solaire réfléchi.
+\url{https://news.sky.com/story/walkie-talkie-skyscraper-beam-melts-cars-10435567}
+Bien entendu, des brises-soleil ont été ajoutés après coup à ce bâtiment. 
+
 % [Figure : Walkie-Talkie]
 
 \chapter{Conclusion sur les transferts de chaleur}
@@ -474,8 +478,8 @@ Ainsi, il est nécessaire, en tant qu’architecte, d’en connaître a minima l
 
 Concernant la conduction, ce mode de transfert de chaleur nécessite de savoir concevoir et dessiner des enveloppes limitant les déperditions thermiques en hiver et les apports thermiques en été. Isoler l’enveloppe du bâtiment est donc pertinent à la fois pour l’été et pour l’hiver. L’architecte devra être capable de mettre en place une stratégie d’isolation thermique adaptée à son projet architectural (cette stratégie diffèrera sûrement entre un projet neuf et une réhabilitation). L’identification des ponts thermiques est nécessaire pour dessiner des détails techniques et constructifs en adéquation avec le concept architectural développé dans le projet.
 
-Concernant la convection, ce mode de transport de chaleur intervient à la fois dans la conception de l’enveloppe du bâtiment (la convection fait baisser légèrement la température des parois) et dans les parois comportant une lame d’air. La convection intervient également lorsque l’architecte conçoit de grands volumes soumis à la stratification de l’air. Ainsi, dans une maison à double hauteur, et notamment dans des hangars, on cherchera à éviter que la chaleur s’accumule en partie haute.
+Concernant la convection, ce mode de transport de chaleur intervient à la fois dans la conception de l’enveloppe du bâtiment (la convection échange de la chaleur entre l'air et la paroi) mais aussi au sein des parois comportant une lame d’air. La convection intervient également lorsque l’architecte conçoit de grands volumes soumis à la stratification de l’air. Ainsi, dans une maison à double hauteur, et notamment dans des hangars, on cherchera à éviter que la chaleur s’accumule en partie haute.
 
 Concernant le rayonnement, la principale source utilisée en architecture est le soleil. Sans avoir besoin de faire des calculs complexes, il est du ressort de l’architecte de réfléchir à l’implantation du bâtiment, à sa géométrie et à son organisation spatiale afin de capter un maximum d’apports solaires en hiver (et bénéficier d’un chauffage gratuit), tout en s’en protégeant en été (via des protections solaires, par exemple). La prise en compte des apports solaires en conception architecturale constitue un des axes de la conception bioclimatique. Ce cours est un cours introductif à la thermique du bâtiment. La conception bioclimatique est un autre cours dispensé en Licence 3 à l’ENSAPL, qui constitue la suite de ce cours.
 
-Les notions de confort d’hiver et d’été sont abordées et détaillées dans la suite du cours \ref{Confort}.
+Les notions de confort d’hiver et d’été sont abordées dans la suite du cours en partie \ref{Confort}.

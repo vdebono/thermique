@@ -63,6 +63,10 @@
 \predate{\begin{center}\large}
 \postdate{\par\end{center}}
 
+\AtBeginEnvironment{itemize}{\samepage}
+\AtBeginEnvironment{enumerate}{\samepage}
+\AtBeginEnvironment{description}{\samepage}
+
 % Figures : espaces resserrés
 \setlength{\floatsep}{10pt plus 2pt minus 2pt}       % entre deux figures qui se suivent
 \setlength{\textfloatsep}{12pt plus 2pt minus 4pt}   % entre une figure (haut/bas de page) et le texte
